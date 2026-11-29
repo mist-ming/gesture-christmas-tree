@@ -333,7 +333,7 @@
         import { FilesetResolver, HandLandmarker } from '@mediapipe/tasks-vision';
 
         const isMobile = window.innerWidth < 768;
-        const DEFAULT_MUSIC_URL = "https://cdn.jsdelivr.net/gh/mist-ming/gesture-christmas-tree@main/assets/shengdanbgm.mp3";
+        const DEFAULT_MUSIC_URL = "https://jsd.onmicrosoft.cn/gh/mist-ming/gesture-christmas-tree@main/assets/shengdanbgm.mp3";
 
         // 从 localStorage 读取粒子设置
         const PARTICLE_SETTINGS_KEY = 'xmas_particle_settings';
@@ -797,9 +797,9 @@
 
             try {
                 console.log('[预加载] 开始加载手势模型...');
-                const vision = await FilesetResolver.forVisionTasks("https://cdn.jsdelivr.net/gh/mist-ming/gesture-christmas-tree@main/js/mediapipe/wasm");
+                const vision = await FilesetResolver.forVisionTasks("https://jsd.onmicrosoft.cn/gh/mist-ming/gesture-christmas-tree@main/js/mediapipe/wasm");
                 handLandmarker = await HandLandmarker.createFromOptions(vision, {
-                    baseOptions: { modelAssetPath: "https://cdn.jsdelivr.net/gh/mist-ming/gesture-christmas-tree@main/assets/hand_landmarker.task", delegate: "GPU" },
+                    baseOptions: { modelAssetPath: "https://jsd.onmicrosoft.cn/gh/mist-ming/gesture-christmas-tree@main/assets/hand_landmarker.task", delegate: "GPU" },
                     runningMode: "VIDEO", numHands: 2
                 });
                 isModelPreloaded = true;
@@ -835,9 +835,9 @@
                     }
                     showToast('正在加载AI模型，请稍候...');
 
-                    const vision = await FilesetResolver.forVisionTasks("https://cdn.jsdelivr.net/gh/mist-ming/gesture-christmas-tree@main/js/mediapipe/wasm");
+                    const vision = await FilesetResolver.forVisionTasks("https://jsd.onmicrosoft.cn/gh/mist-ming/gesture-christmas-tree@main/js/mediapipe/wasm");
                     handLandmarker = await HandLandmarker.createFromOptions(vision, {
-                        baseOptions: { modelAssetPath: "https://cdn.jsdelivr.net/gh/mist-ming/gesture-christmas-tree@main/assets/hand_landmarker.task", delegate: "GPU" },
+                        baseOptions: { modelAssetPath: "https://jsd.onmicrosoft.cn/gh/mist-ming/gesture-christmas-tree@main/assets/hand_landmarker.task", delegate: "GPU" },
                         runningMode: "VIDEO", numHands: 2
                     });
 
@@ -912,9 +912,9 @@
 
                 // 如果模型还没预加载完成，先加载模型
                 if (!handLandmarker) {
-                    const vision = await FilesetResolver.forVisionTasks("https://cdn.jsdelivr.net/gh/mist-ming/gesture-christmas-tree@main/js/mediapipe/wasm");
+                    const vision = await FilesetResolver.forVisionTasks("https://jsd.onmicrosoft.cn/gh/mist-ming/gesture-christmas-tree@main/js/mediapipe/wasm");
                     handLandmarker = await HandLandmarker.createFromOptions(vision, {
-                        baseOptions: { modelAssetPath: "https://cdn.jsdelivr.net/gh/mist-ming/gesture-christmas-tree@main/assets/hand_landmarker.task", delegate: "GPU" },
+                        baseOptions: { modelAssetPath: "https://jsd.onmicrosoft.cn/gh/mist-ming/gesture-christmas-tree@main/assets/hand_landmarker.task", delegate: "GPU" },
                         runningMode: "VIDEO", numHands: 2
                     });
                 }
